@@ -1,0 +1,11 @@
+{
+  "context-saver-monitor": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node scripts/check-context.mjs --agent antigravity",
+        "timeout": 5
+      }
+    ]
+  }
+}

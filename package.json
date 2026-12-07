@@ -1,0 +1,37 @@
+{
+  "name": "context-saver",
+  "version": "3.0.0",
+  "type": "module",
+  "description": "Zero-overhead context monitor and lossless multi-agent handoff plugin for Antigravity, Claude Code, and OpenAI Codex CLI.",
+  "author": "ocean",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ouhaichuan875-collab/context-saver.git"
+  },
+  "homepage": "https://github.com/ouhaichuan875-collab/context-saver#readme",
+  "bugs": {
+    "url": "https://github.com/ouhaichuan875-collab/context-saver/issues"
+  },
+  "keywords": [
+    "antigravity",
+    "claude-code",
+    "codex-cli",
+    "ai-agents",
+    "context-management",
+    "handoff",
+    "plugin",
+    "skill"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "doctor": "node scripts/doctor.mjs",
+    "install:antigravity": "node scripts/install.mjs --target antigravity",
+    "install:claude": "node scripts/install.mjs --target claude",
+    "install:codex": "node scripts/install.mjs --target codex",
+    "install:all": "node scripts/install.mjs --target all"
+  }
+}

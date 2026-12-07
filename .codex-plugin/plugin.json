@@ -1,0 +1,9 @@
+{
+  "name": "context-saver",
+  "displayName": "Context Saver",
+  "description": "Zero-overhead context monitor and lossless handoff skill/hooks for OpenAI Codex CLI, Claude Code, and Antigravity.",
+  "version": "3.0.0",
+  "author": "ocean",
+  "license": "MIT",
+  "repository": "https://github.com/ouhaichuan875-collab/context-saver"
+}

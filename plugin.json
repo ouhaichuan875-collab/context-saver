@@ -1,0 +1,15 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "context-saver",
+  "displayName": "Context Saver",
+  "description": "Zero-overhead context monitor and lossless multi-agent handoff plugin: archives pasted screenshots, PDFs, and Office docs (.docx/.pptx/.xlsx with plain-text mirrors) to a persistent vault, redacts secrets, and supports one-click named conversation handoff with model inheritance.",
+  "version": "3.0.0",
+  "author": "ocean",
+  "license": "MIT",
+  "repository": "https://github.com/ouhaichuan875-collab/context-saver",
+  "suggestedPrompts": [
+    "Hand off this conversation to a new session (archive all attachments, keep model, auto-name both sessions)",
+    "Generate a portable HANDOFF.md for Claude Code or Codex CLI",
+    "Switch Context Saver preset to deep-project (120K / 180K)"
+  ]
+}

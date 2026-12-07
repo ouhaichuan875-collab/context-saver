@@ -1,0 +1,38 @@
+{
+  "enabled": true,
+  "preset": "balanced",
+  "language": "auto",
+  "oneClickCard": true,
+  "bytesPerToken": 3.5,
+  "fallbackModel": "pro",
+  "vaultMaxAgeDays": 60,
+  "redaction": {
+    "mode": "mask"
+  },
+  "presets": {
+    "aggressive": {
+      "softTokens": 50000,
+      "softSteps": 50,
+      "hardTokens": 90000,
+      "hardSteps": 90,
+      "cooldownSteps": 25,
+      "cooldownTokens": 25000
+    },
+    "balanced": {
+      "softTokens": 80000,
+      "softSteps": 80,
+      "hardTokens": 130000,
+      "hardSteps": 130,
+      "cooldownSteps": 35,
+      "cooldownTokens": 35000
+    },
+    "deep-project": {
+      "softTokens": 120000,
+      "softSteps": 120,
+      "hardTokens": 180000,
+      "hardSteps": 180,
+      "cooldownSteps": 45,
+      "cooldownTokens": 45000
+    }
+  }
+}

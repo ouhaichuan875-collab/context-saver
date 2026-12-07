@@ -1,0 +1,10 @@
+{
+  "name": "context-saver",
+  "description": "Zero-overhead context monitor and lossless handoff plugin with persistent attachment vault, Office text extraction, and secret redaction.",
+  "version": "3.0.0",
+  "author": {
+    "name": "ocean"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/ouhaichuan875-collab/context-saver"
+}
